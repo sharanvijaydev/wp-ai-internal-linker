@@ -1,0 +1,248 @@
+/**
+ * AI Internal Linker — Admin Styles
+ */
+
+/* ==========================================
+   CARDS
+   ========================================== */
+
+.wail-card {
+    background: #fff;
+    padding: 25px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    max-width: 850px;
+}
+
+.wail-card h2 {
+    margin-top: 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+/* ==========================================
+   STATS GRID
+   ========================================== */
+
+.wail-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.wail-stat-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-left: 4px solid #ccc;
+    padding: 20px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.wail-stat-total   { border-left-color: #007bff; }
+.wail-stat-orphan  { border-left-color: #dc3545; }
+.wail-stat-deadend { border-left-color: #ffc107; }
+
+.wail-stat-number {
+    display: block;
+    font-size: 36px;
+    font-weight: 700;
+    color: #1d2327;
+}
+
+.wail-stat-label {
+    display: block;
+    margin-top: 8px;
+    color: #666;
+    font-size: 13px;
+}
+
+/* ==========================================
+   TABS
+   ========================================== */
+
+.wail-tabs {
+    display: flex;
+    gap: 5px;
+    margin: 20px 0 0;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.wail-tab {
+    padding: 10px 20px;
+    border: 1px solid #e0e0e0;
+    border-bottom: none;
+    border-radius: 4px 4px 0 0;
+    background: #f0f0f1;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.wail-tab.active {
+    background: #fff;
+    border-bottom: 2px solid #fff;
+    margin-bottom: -2px;
+}
+
+.wail-tab-count {
+    background: #dc3545;
+    color: #fff;
+    border-radius: 10px;
+    padding: 1px 8px;
+    font-size: 11px;
+    margin-left: 5px;
+}
+
+.wail-tab-description {
+    background: #f9f9f9;
+    padding: 10px 15px;
+    border-left: 3px solid #007bff;
+    margin: 15px 0;
+    color: #555;
+}
+
+/* ==========================================
+   SCANNER CONTROLS
+   ========================================== */
+
+.wail-scanner-controls {
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.wail-status-text {
+    color: #666;
+    font-style: italic;
+}
+
+/* ==========================================
+   META BOX
+   ========================================== */
+
+#wail-metabox .wail-notice {
+    background: #fff8e1;
+    padding: 12px 15px;
+    border-left: 3px solid #ffc107;
+    margin: 0;
+}
+
+.wail-meta-info {
+    margin: 0 0 12px;
+    color: #555;
+}
+
+/* Suggestion Item */
+.wail-suggestion-item {
+    background: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 12px;
+    transition: background 0.2s;
+}
+
+.wail-suggestion-item:hover {
+    background: #f0f7ff;
+}
+
+.wail-suggestion-item.wail-applied {
+    background: #e8f5e9;
+    border-color: #28a745;
+}
+
+.wail-suggestion-anchor {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1d2327;
+    margin-bottom: 5px;
+}
+
+.wail-suggestion-anchor mark {
+    background: #fff3cd;
+    padding: 2px 4px;
+    border-radius: 3px;
+}
+
+.wail-suggestion-target {
+    font-size: 13px;
+    color: #007bff;
+    margin-bottom: 5px;
+}
+
+.wail-suggestion-reason {
+    font-size: 12px;
+    color: #666;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.wail-suggestion-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.wail-applied-text {
+    color: #28a745;
+    font-weight: 600;
+}
+
+/* ==========================================
+   SETTINGS PAGE
+   ========================================== */
+
+.wail-provider-config {
+    margin-top: 15px;
+    padding: 15px;
+    background: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+}
+
+.wail-provider-config h3 {
+    margin-top: 0;
+}
+
+.wail-test-result {
+    margin-left: 10px;
+    font-weight: 600;
+}
+
+/* ==========================================
+   BADGES
+   ========================================== */
+
+.wail-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.wail-badge-red    { background: #f8d7da; color: #721c24; }
+.wail-badge-yellow { background: #fff3cd; color: #856404; }
+.wail-badge-green  { background: #d4edda; color: #155724; }
+
+/* ==========================================
+   RESPONSIVE
+   ========================================== */
+
+@media screen and (max-width: 782px) {
+    .wail-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wail-tabs {
+        flex-direction: column;
+    }
+
+    .wail-suggestion-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
