@@ -51,7 +51,7 @@ This free plugin uses AI to analyze your content and suggest relevant internal l
 
 ```bash
 cd /path/to/wordpress/wp-content/plugins/
-git clone https://github.com/YOUR_USERNAME/wp-ai-internal-linker.git
+git clone https://github.com/sharanvijaydev/wp-ai-internal-linker.git
 ```
 
 1. Activate in WordPress → Plugins
